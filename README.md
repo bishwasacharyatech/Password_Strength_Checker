@@ -1,7 +1,6 @@
-<<<<<<< HEAD
-﻿# Password Strength Checker
+# Password Strength Checker
 
-Simple HTML, CSS, and JavaScript page that checks basic password rules in the browser.
+Simple password strength checker available as a Python script and a basic HTML/CSS/JS web page.
 
 ## Checks
 - At least 8 characters
@@ -14,7 +13,7 @@ Simple HTML, CSS, and JavaScript page that checks basic password rules in the br
 - **Weak**: 0-2 points
 - **Medium**: 3-4 points
 - **Strong**: 5 points
-=======
-# studentmgmt
-this is student management
->>>>>>> 49e2a0519200db20485de9d70ca4d6e0a8afab8a
+
+## How to Run
+- **Python**: `python main.py` (or `py main.py` on Windows)
+- **Browser**: Open `index.html` in a web browser
