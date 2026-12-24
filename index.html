@@ -1,20 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Password Strength Checker</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Password Strength Checker</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Password Strength Checker</h1>
+  <div class="container">
+    <h1>🔐 Advanced Password Strength Checker</h1>
+    <p class="subtitle">Real-time analysis with entropy, pattern detection &amp; crack-time estimate</p>
 
-  <label for="password">Enter a password:</label><br>
-  <input type="password" id="password">
-  <button type="button" onclick="checkPassword()">Check</button>
+    <div class="input-wrap">
+      <input type="password" id="password" placeholder="Enter a password..." autocomplete="off" spellcheck="false" />
+      <button type="button" class="toggle-btn" id="toggleBtn" title="Show / Hide">👁</button>
+    </div>
 
-  <p id="result"></p>
-  <ul id="tips"></ul>
+    <div class="strength-bar">
+      <div class="strength-bar-fill" id="barFill"></div>
+    </div>
+
+    <div class="strength-label">
+      <span class="badge weak" id="badge">Weak</span>
+      <span class="score" id="scoreText">Score: 0 / 100</span>
+    </div>
+
+    <div class="grid" id="checks"></div>
+
+    <div class="details">
+      <h3>Analysis Details</h3>
+      <div class="stat-row"><span class="k">Length</span><span class="v" id="statLength">0</span></div>
+      <div class="stat-row"><span class="k">Entropy</span><span class="v" id="statEntropy">0 bits</span></div>
+      <div class="stat-row"><span class="k">Character Variety</span><span class="v" id="statVariety">0 / 4</span></div>
+      <div class="stat-row"><span class="k">Estimated Crack Time</span><span class="v" id="statCrack">—</span></div>
+      <div class="stat-row"><span class="k">Patterns Detected</span><span class="v" id="statPatterns">None</span></div>
+    </div>
+
+    <ul class="tips" id="tips"></ul>
+
+    <div class="footer">All processing happens locally in your browser.</div>
+  </div>
 
   <script src="script.js"></script>
 </body>
